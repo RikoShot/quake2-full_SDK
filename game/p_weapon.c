@@ -959,7 +959,7 @@ void Machinegun_Fire (edict_t *ent)
 	int			damage;
 	int			kick = 2;
 	vec3_t		offset;
-	int		damage;
+	//int		damage;
 	float	damage_radius;
 	int		radius_damage;
 
