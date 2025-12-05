@@ -83,17 +83,17 @@ void medic_idle (edict_t *self)
 
 	gi.sound (self, CHAN_VOICE, sound_idle1, 1, ATTN_IDLE, 0);
 
-	ent = medic_FindDeadMonster(self);
+	/*ent = medic_FindDeadMonster(self);
 	if (ent)
 	{
 		self->enemy = ent;
 		self->enemy->owner = self;
 		self->monsterinfo.aiflags |= AI_MEDIC;
 		FoundTarget (self);
-	}
+	}*/
 }
 
-void medic_search (edict_t *self)
+/*void medic_search(edict_t* self)
 {
 	edict_t	*ent;
 
@@ -111,7 +111,7 @@ void medic_search (edict_t *self)
 			FoundTarget (self);
 		}
 	}
-}
+} */
 
 void medic_sight (edict_t *self, edict_t *other)
 {

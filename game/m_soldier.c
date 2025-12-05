@@ -505,7 +505,7 @@ void soldier_fire (edict_t *self, int flash_number)
 	{
 		monster_fire_blaster (self, start, aim, 5, 600, flash_index, EF_BLASTER);
 	}
-	else if (self->s.skinnum <= 3)
+	/*else if (self->s.skinnum <= 3)
 	{
 		monster_fire_shotgun (self, start, aim, 2, 1, DEFAULT_SHOTGUN_HSPREAD, DEFAULT_SHOTGUN_VSPREAD, DEFAULT_SHOTGUN_COUNT, flash_index);
 	}
@@ -520,7 +520,7 @@ void soldier_fire (edict_t *self, int flash_number)
 			self->monsterinfo.aiflags &= ~AI_HOLD_FRAME;
 		else
 			self->monsterinfo.aiflags |= AI_HOLD_FRAME;
-	}
+	} */
 }
 
 // ATTACK1 (blaster/shotgun)
