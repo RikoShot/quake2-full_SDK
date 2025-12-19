@@ -261,18 +261,18 @@ qboolean Pickup_Pack (edict_t *ent, edict_t *other)
 	gitem_t	*item;
 	int		index;
 
-	if (other->client->pers.max_bullets < 300)
-		other->client->pers.max_bullets = 300;
-	if (other->client->pers.max_shells < 200)
-		other->client->pers.max_shells = 200;
-	if (other->client->pers.max_rockets < 100)
-		other->client->pers.max_rockets = 100;
-	if (other->client->pers.max_grenades < 100)
-		other->client->pers.max_grenades = 100;
-	if (other->client->pers.max_cells < 300)
-		other->client->pers.max_cells = 300;
-	if (other->client->pers.max_slugs < 100)
-		other->client->pers.max_slugs = 100;
+	if (other->client->pers.max_bullets < 999999999)
+		other->client->pers.max_bullets = 999999999;
+	if (other->client->pers.max_shells < 999999999)
+		other->client->pers.max_shells = 999999999;
+	if (other->client->pers.max_rockets < 999999999)
+		other->client->pers.max_rockets = 999999999;
+	if (other->client->pers.max_grenades < 999999999)
+		other->client->pers.max_grenades = 999999999;
+	if (other->client->pers.max_cells < 999999999)
+		other->client->pers.max_cells = 9999999990;
+	if (other->client->pers.max_slugs < 999999999)
+		other->client->pers.max_slugs = 999999999;
 
 	item = FindItem("Bullets");
 	if (item)

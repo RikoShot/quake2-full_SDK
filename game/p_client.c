@@ -1085,6 +1085,99 @@ void spectator_respawn (edict_t *ent)
 
 //==============================================================
 
+void GiveClassWeapons(edict_t* ent)
+{
+	gclient_t* cl = ent->client;
+	gitem_t* item;
+
+	// Clear old inventory
+	memset(cl->pers.inventory, 0, sizeof(cl->pers.inventory));
+
+	switch (cl->pers.player_class)
+	{
+	case CLASS_CACTUS:
+		item = FindItem("Machinegun");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Bullets"))] = 99999999;
+		cl->newweapon = item;
+
+		item = FindItem("Chaingun");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->newweapon = item;
+		
+		break;
+
+	case CLASS_HOLLY:
+		item = FindItem("Blaster");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->newweapon = item;
+
+		item = FindItem("BFG10K");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Cells"))] = 99999999;
+
+		cl->newweapon = item;
+		break;
+
+	case CLASS_LEMON:
+		item = FindItem("HyperBlaster");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Cells"))] = 99999999;
+		cl->newweapon = item;
+
+		item = FindItem("Rocket Launcher");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Rockets"))] = 99999999;
+
+		cl->newweapon = item;
+		break;
+
+	case CLASS_CORAL:
+		item = FindItem("Shotgun");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Shells"))] = 99999999;
+		cl->newweapon = item;
+
+		item = FindItem("HyperBlaster");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Cells"))] += 99999999;
+
+		cl->newweapon = item;
+		break;
+
+	case CLASS_SHIITAKE:
+		item = FindItem("Railgun");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Slugs"))] = 99999999;
+		cl->newweapon = item;
+
+		item = FindItem("Grenade Launcher");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Grenades"))] = 99999999;
+
+		cl->newweapon = item;
+		break;
+
+	case CLASS_AURBERGINE:
+		item = FindItem("Blaster");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+
+		item = FindItem("BFG10K");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->pers.inventory[ITEM_INDEX(FindItem("Cells"))] = 999;
+
+		cl->newweapon = item;
+		break;
+
+	default:
+		item = FindItem("Blaster");
+		cl->pers.inventory[ITEM_INDEX(item)] = 1;
+		cl->newweapon = item;
+		break;
+	}
+
+	cl->pers.weapon = cl->newweapon;
+}
 
 /*
 ===========
@@ -1112,6 +1205,7 @@ void PutClientInServer (edict_t *ent)
 
 	index = ent-g_edicts-1;
 	client = ent->client;
+
 
 	// deathmatch wipes most client data every spawn
 	if (deathmatch->value)
@@ -1149,15 +1243,24 @@ void PutClientInServer (edict_t *ent)
 	}
 
 	// clear everything but the persistant data
-	saved = client->pers;
-	memset (client, 0, sizeof(*client));
-	client->pers = saved;
+	//saved = client->pers;
+	//memset (client, 0, sizeof(*client));
+	//client->pers = saved;
+
+	int saved_class = client->pers.player_class;
+
+	InitClientPersistant(client);
+
+	client->pers.player_class = saved_class;
+
 	if (client->pers.health <= 0)
 		InitClientPersistant(client);
 	client->resp = resp;
 
 	// copy some data from the client to the entity
 	FetchClientEntData (ent);
+	GiveClassWeapons(ent);
+	
 
 	// clear entity values
 	ent->groundentity = NULL;
@@ -1203,6 +1306,9 @@ void PutClientInServer (edict_t *ent)
 		else if (client->ps.fov > 160)
 			client->ps.fov = 160;
 	}
+
+
+	
 
 	client->ps.gunindex = gi.modelindex(client->pers.weapon->view_model);
 
@@ -1253,7 +1359,12 @@ void PutClientInServer (edict_t *ent)
 	// force the current weapon up
 	client->newweapon = client->pers.weapon;
 	ChangeWeapon (ent);
+
+	//ent->client->death_time = level.time + 60.0f; // optional, not needed if using health_rate
+	ent->client->next_health_tick = level.time + 1.0f;
+	ent->client->health_rate = 0.05f; // lose N HP per second
 }
+
 
 /*
 =====================
@@ -1298,6 +1409,24 @@ void ClientBegin (edict_t *ent)
 	int		i;
 
 	ent->client = game.clients + (ent - g_edicts - 1);
+
+	if (ent->client->pers.player_class == CLASS_NONE)
+	{
+		gi.centerprintf(ent,
+			"Select an Android:\n"
+			"Cactus\n"
+			"Holly\n"
+			"Cemon\n"
+			"Coral\n"
+			"Shiitake\n"
+			"Aubergine\n"
+			"Use the Command Console\n"
+			"Usage: class <cactus|holly|lemon|coral|shiitake|aubergine>\n");
+		return;
+	}
+
+
+
 
 	if (deathmatch->value)
 	{
@@ -1740,6 +1869,36 @@ void ClientThink (edict_t *ent, usercmd_t *ucmd)
 		other = g_edicts + i;
 		if (other->inuse && other->client->chase_target == ent)
 			UpdateChaseCam(other);
+	}
+	/*if (ent->health > 0)
+	{
+		float delta = ent->client->health_rate * FRAMETIME; 
+		ent->health -= delta;
+	}*/
+
+	/*if (ent->health <= 0)
+	{
+		ent->health = 0;
+		player_die(ent, ent, ent, 100000, vec3_origin);
+
+	}*/
+
+	//Health Decay
+	if (ent->health > 0 && level.time >= ent->client->next_health_tick)
+	{
+		// reduce health over time
+		//float delta = ent->client->health_rate * FRAMETIME; // FRAMETIME = time per frame
+		//ent->health -= delta;
+
+		ent->health -= ent->client->health_rate; // HP per second
+		ent->client->next_health_tick = level.time + 1.0f;
+
+		// clamp to avoid negative health
+		if (ent->health <= 0)
+		{
+			ent->health = 0;
+			player_die(ent, ent, ent, 100000, vec3_origin);
+		}
 	}
 }
 

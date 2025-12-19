@@ -20,6 +20,59 @@ Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
 #include "g_local.h"
 #include "m_player.h"
 
+void Cmd_Class_f(edict_t* ent)
+{
+
+	gi.cprintf(ent, PRINT_HIGH, "Cmd_Class_f called\n");
+
+	if (!ent->client) {
+		return;
+	}
+
+	char* arg;
+	arg = gi.argv(1);
+
+	if (!arg || !arg[0])
+	{
+		gi.cprintf(ent, PRINT_HIGH,
+			"Usage: class <cactus|holly|lemon|coral|shiitake|aubergine>\n");
+		return;
+	}
+
+	if (!Q_stricmp(arg, "cactus"))
+	{
+		ent->client->pers.player_class = CLASS_CACTUS;
+	}
+	else if (!Q_stricmp(arg, "holly"))
+	{
+		ent->client->pers.player_class = CLASS_HOLLY;
+	}
+	else if (!Q_stricmp(arg, "lemon"))
+	{
+		ent->client->pers.player_class = CLASS_LEMON;
+	}
+	else if (!Q_stricmp(arg, "coral"))
+	{
+		ent->client->pers.player_class = CLASS_CORAL;
+	}
+	else if (!Q_stricmp(arg, "shiitake"))
+	{
+		ent->client->pers.player_class = CLASS_SHIITAKE;
+	}
+	else if (!Q_stricmp(arg, "aubergine"))
+	{
+		ent->client->pers.player_class = CLASS_AURBERGINE;
+	}
+	else
+	{
+		gi.cprintf(ent, PRINT_HIGH, "Unknown class.\n");
+		return;
+	}
+
+	gi.cprintf(ent, PRINT_HIGH, "Class selected: %s\n", arg);
+
+	PutClientInServer(ent);
+}
 
 char *ClientTeam (edict_t *ent)
 {
@@ -981,6 +1034,8 @@ void ClientCommand (edict_t *ent)
 		Cmd_WeapLast_f (ent);
 	else if (Q_stricmp (cmd, "kill") == 0)
 		Cmd_Kill_f (ent);
+	else if (Q_stricmp(cmd, "class") == 0)
+		Cmd_Class_f(ent);
 	else if (Q_stricmp (cmd, "putaway") == 0)
 		Cmd_PutAway_f (ent);
 	else if (Q_stricmp (cmd, "wave") == 0)
@@ -989,4 +1044,5 @@ void ClientCommand (edict_t *ent)
 		Cmd_PlayerList_f(ent);
 	else	// anything that doesn't match a command will be a chat
 		Cmd_Say_f (ent, false, true);
+	
 }

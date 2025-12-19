@@ -960,6 +960,11 @@ void ClientCommand (edict_t *ent)
 
 	cmd = gi.argv(0);
 
+	if (Q_stricmp(cmd, "class") == 0)
+	{
+		Cmd_Class_f(ent);
+		return;
+	}
 	if (Q_stricmp (cmd, "players") == 0)
 	{
 		Cmd_Players_f (ent);

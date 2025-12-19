@@ -91,6 +91,7 @@ Killed
 */
 void Killed (edict_t *targ, edict_t *inflictor, edict_t *attacker, int damage, vec3_t point)
 {
+
 	if (targ->health < -999)
 		targ->health = -999;
 
@@ -105,11 +106,12 @@ void Killed (edict_t *targ, edict_t *inflictor, edict_t *attacker, int damage, v
 			if (coop->value && attacker->client)
 				attacker->client->resp.score++;
 			// medics won't heal monsters that they kill themselves
-			if (strcmp(attacker->classname, "monster_medic") == 0)
+			if (attacker && attacker->classname && strcmp (attacker->classname,"monster_medic") == 0)
 				targ->owner = attacker;
 		}
 	}
 
+	
 	if (targ->movetype == MOVETYPE_PUSH || targ->movetype == MOVETYPE_STOP || targ->movetype == MOVETYPE_NONE)
 	{	// doors, triggers, etc
 		targ->die (targ, inflictor, attacker, damage, point);
@@ -123,6 +125,7 @@ void Killed (edict_t *targ, edict_t *inflictor, edict_t *attacker, int damage, v
 	}
 
 	targ->die (targ, inflictor, attacker, damage, point);
+
 }
 
 
@@ -494,12 +497,25 @@ void T_Damage (edict_t *targ, edict_t *inflictor, edict_t *attacker, vec3_t dir,
 
 		targ->health = targ->health - take;
 			
-		if (targ->health <= 0)
+		/*if (targ->health <= 0)
 		{
 			if ((targ->svflags & SVF_MONSTER) || (client))
 				targ->flags |= FL_NO_KNOCKBACK;
 			Killed (targ, inflictor, attacker, take, point);
 			return;
+		}*/
+
+		if (!client)
+		{
+			targ->health -= take;
+
+			if (targ->health <= 0)
+			{
+				if (targ->svflags & SVF_MONSTER)
+					targ->flags |= FL_NO_KNOCKBACK;
+				Killed(targ, inflictor, attacker, take, point);
+				return;
+			}
 		}
 	}
 

@@ -131,6 +131,7 @@ typedef struct client_s
 
 	int				challenge;			// challenge of this user, randomly generated
 
+	
 	netchan_t		netchan;
 } client_t;
 

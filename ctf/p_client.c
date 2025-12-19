@@ -1158,7 +1158,7 @@ void PutClientInServer (edict_t *ent)
 			client->ps.fov = 160;
 	}
 
-	client->ps.gunindex = gi.modelindex(client->pers.weapon->view_model);
+	//client->ps.gunindex = gi.modelindex(client->pers.weapon->view_model);
 
 	// clear entity state values
 	ent->s.effects = 0;

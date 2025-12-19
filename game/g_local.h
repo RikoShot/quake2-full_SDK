@@ -825,6 +825,17 @@ void GetChaseTarget(edict_t *ent);
 #define	ANIM_DEATH		5
 #define	ANIM_REVERSE	6
 
+//Player Classes
+typedef enum
+{
+	CLASS_NONE = 0,
+	CLASS_CACTUS,
+	CLASS_HOLLY,
+	CLASS_LEMON,
+	CLASS_CORAL,
+	CLASS_SHIITAKE,
+	CLASS_AURBERGINE,
+} playerclass_t;
 
 // client data that stays across multiple level loads
 typedef struct
@@ -862,6 +873,7 @@ typedef struct
 	int			helpchanged;
 
 	qboolean	spectator;			// client is a spectator
+	playerclass_t	player_class;
 } client_persistant_t;
 
 // client data that stays across deathmatch respawns
@@ -874,6 +886,8 @@ typedef struct
 
 	qboolean	spectator;			// client is a spectator
 } client_respawn_t;
+
+
 
 // this structure is cleared on each PutClientInServer(),
 // except for 'client->pers'
@@ -956,6 +970,9 @@ struct gclient_s
 	int			flood_whenhead;		// head pointer for when said
 
 	float		respawn_time;		// can respawn when time > this
+	float		death_time;			//health reaches 0
+	float		health_rate;		//health lost persecond
+	float		next_health_tick;
 
 	edict_t		*chase_target;		// player we are chasing
 	qboolean	update_chase;		// need to update chase info?
