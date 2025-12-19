@@ -1,5 +1,5 @@
 
-Assault Android Quake is a Quake MOd reimagining of one of my childhood game growing up, Assault Android Cactus - by Witchbeam.
+Assault Android Quake is a Quake MOd reimagining of one of my childhood games growing up, Assault Android Cactus - by Witchbeam.
 
 
 At the start ofthe game, you'll be promted to selcets an Android
