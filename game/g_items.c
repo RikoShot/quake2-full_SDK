@@ -217,7 +217,7 @@ qboolean Pickup_AncientHead (edict_t *ent, edict_t *other)
 
 	return true;
 }
-
+/*
 qboolean Pickup_Bandolier (edict_t *ent, edict_t *other)
 {
 	gitem_t	*item;
@@ -332,7 +332,7 @@ qboolean Pickup_Pack (edict_t *ent, edict_t *other)
 		SetRespawn (ent, ent->item->quantity);
 
 	return true;
-}
+}*/
 
 //======================================================================
 

@@ -1,0 +1,625 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(517,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  g_ai.c
+C:\_repos\quake2-full_SDK\game\g_ai.c(771,47): warning C4100: 'dist': unreferenced formal parameter
+  g_chase.c
+  g_cmds.c
+C:\_repos\quake2-full_SDK\game\g_cmds.c(34,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(57,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(58,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(722,4): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(725,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(808,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(809,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(810,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(821,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(828,2): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(875,7): warning C4459: declaration of 'st' hides global declaration
+      C:\_repos\quake2-full_SDK\game\g_local.h(456,21):
+      see declaration of 'st'
+  
+C:\_repos\quake2-full_SDK\game\g_cmds.c(897,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(885,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_cmds.c(893,4): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_combat.c
+C:\_repos\quake2-full_SDK\game\g_combat.c(370,51): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_combat.c(370,36): warning C4100: 'targ': unreferenced formal parameter
+  g_func.c
+C:\_repos\quake2-full_SDK\game\g_func.c(412,89): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(419,91): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(597,91): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(603,92): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1083,89): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1090,91): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1466,89): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1479,91): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1946,89): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_func.c(1957,91): error C2065: 'MOD_CRUSH': undeclared identifier
+  g_items.c
+C:\_repos\quake2-full_SDK\game\g_items.c(43,12): warning C4211: nonstandard extension used: redefined extern to static
+C:\_repos\quake2-full_SDK\game\g_items.c(44,12): warning C4211: nonstandard extension used: redefined extern to static
+C:\_repos\quake2-full_SDK\game\g_items.c(45,12): warning C4211: nonstandard extension used: redefined extern to static
+C:\_repos\quake2-full_SDK\game\g_items.c(226,26): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(227,23): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(228,26): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(229,23): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(230,26): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(231,23): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(232,26): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(233,23): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(240,66): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(241,63): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(249,66): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(250,63): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(264,26): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(265,23): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(266,26): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(267,23): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(268,26): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(269,23): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(270,26): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(271,23): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(272,26): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(273,23): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(274,26): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(275,23): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(282,66): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(283,63): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(291,66): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(292,63): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(300,66): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(301,63): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(309,66): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(310,63): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(318,66): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(319,63): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(327,66): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(328,63): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(456,27): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(458,27): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(460,27): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(462,27): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(464,27): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\g_items.c(466,27): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+  g_main.c
+C:\_repos\quake2-full_SDK\game\g_main.c(148,2): warning C4996: 'vsprintf': This function or variable may be unsafe. Consider using vsprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_main.c(160,2): warning C4996: 'vsprintf': This function or variable may be unsafe. Consider using vsprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_main.c(233,7): warning C4996: 'strdup': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strdup. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_main.c(235,7): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_main.c(239,9): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_main.c(252,8): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_misc.c
+C:\_repos\quake2-full_SDK\game\g_misc.c(31,61): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(31,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(104,77): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(104,41): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(130,88): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(130,73): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(130,59): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(130,39): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(281,91): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(281,76): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(281,62): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(281,42): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(342,85): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(342,66): warning C4100: 'plane': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(422,86): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(422,67): warning C4100: 'plane': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(545,64): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(545,48): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(593,61): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(593,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_misc.c(674,90): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_misc.c(761,66): error C2065: 'MOD_EXPLOSIVE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_misc.c(893,72): error C2065: 'MOD_BARREL': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_misc.c(1335,61): error C2065: 'MOD_BOMB': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_misc.c(1700,11): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_monster.c
+C:\_repos\quake2-full_SDK\game\g_monster.c(33,65): error C2065: 'MOD_UNKNOWN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_monster.c(43,76): error C2065: 'MOD_UNKNOWN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_monster.c(237,101): error C2065: 'MOD_WATER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_monster.c(255,101): error C2065: 'MOD_WATER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_monster.c(277,100): error C2065: 'MOD_LAVA': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_monster.c(285,99): error C2065: 'MOD_SLIME': undeclared identifier
+  g_phys.c
+  g_save.c
+C:\_repos\quake2-full_SDK\game\g_save.c(226,25): warning C4100: 'f': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_save.c(474,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_save.c(469,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_save.c(495,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_save.c(635,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_save.c(690,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_spawn.c
+C:\_repos\quake2-full_SDK\game\g_spawn.c(380,5): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(433,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(543,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(544,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(812,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(819,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_spawn.c(822,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_svcmds.c
+C:\_repos\quake2-full_SDK\game\g_svcmds.c(244,10): warning C4459: declaration of 'game' hides global declaration
+      C:\_repos\quake2-full_SDK\game\g_local.h(452,22):
+      see declaration of 'game'
+  
+C:\_repos\quake2-full_SDK\game\g_svcmds.c(249,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_svcmds.c(251,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_svcmds.c(255,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  g_target.c
+C:\_repos\quake2-full_SDK\game\g_target.c(26,62): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(26,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(58,65): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(58,49): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(93,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_target.c(121,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_target.c(123,3): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_target.c(118,62): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(118,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(154,48): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(189,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_target.c(236,72): error C2065: 'MOD_EXPLOSIVE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_target.c(284,108): error C2065: 'MOD_EXIT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_target.c(349,67): error C2065: 'MOD_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_target.c(427,89): error C2065: 'MOD_TARGET_BLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_target.c(532,113): error C2065: 'MOD_TARGET_LASER': undeclared identifier
+  g_trigger.c
+C:\_repos\quake2-full_SDK\game\g_trigger.c(66,40): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(72,79): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(72,60): warning C4100: 'plane': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(111,62): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(111,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(189,49): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(212,47): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(326,50): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(394,86): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(394,67): warning C4100: 'plane': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(455,56): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(455,40): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\g_trigger.c(493,104): error C2065: 'MOD_TRIGGER_HURT': undeclared identifier
+  g_turret.c
+C:\_repos\quake2-full_SDK\game\g_turret.c(58,109): error C2065: 'MOD_CRUSH': undeclared identifier
+  g_utils.c
+C:\_repos\quake2-full_SDK\game\g_utils.c(396,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\g_utils.c(560,105): error C2065: 'MOD_TELEFRAG': undeclared identifier
+  g_weapon.c
+C:\_repos\quake2-full_SDK\game\g_weapon.c(111,94): error C2065: 'MOD_HIT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(309,10): error C2065: 'MOD_HYPERBLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(311,10): error C2065: 'MOD_BLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(421,10): error C2065: 'MOD_HYPERBLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(423,10): error C2065: 'MOD_BLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(515,10): error C2065: 'MOD_HANDGRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(517,10): error C2065: 'MOD_GRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(522,9): error C2065: 'MOD_HELD_GRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(524,9): error C2065: 'MOD_HG_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(526,9): error C2065: 'MOD_G_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(687,98): error C2065: 'MOD_ROCKET': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(703,75): error C2065: 'MOD_R_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(785,88): error C2065: 'MOD_RAILGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(851,113): error C2065: 'MOD_BFG_EFFECT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(877,97): error C2065: 'MOD_BFG_BLAST': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(878,53): error C2065: 'MOD_BFG_BLAST': undeclared identifier
+C:\_repos\quake2-full_SDK\game\g_weapon.c(948,94): error C2065: 'MOD_BFG_LASER': undeclared identifier
+  m_actor.c
+C:\_repos\quake2-full_SDK\game\m_actor.c(230,65): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(230,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(339,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(339,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(339,41): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(401,57): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(401,41): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(496,86): warning C4100: 'surf': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_actor.c(496,67): warning C4100: 'plane': unreferenced formal parameter
+  m_berserk.c
+C:\_repos\quake2-full_SDK\game\m_berserk.c(39,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(222,31): warning C4100: 'self': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(315,57): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(315,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(381,92): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(381,63): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_berserk.c(381,43): warning C4100: 'inflictor': unreferenced formal parameter
+  Generating Code...
+C:\_repos\quake2-full_SDK\game\g_combat.c(249,1): warning C4701: potentially uninitialized local variable 'index' used
+C:\_repos\quake2-full_SDK\game\g_combat.c(209,1): warning C4701: potentially uninitialized local variable 'power' used
+  Compiling...
+  m_boss2.c
+C:\_repos\quake2-full_SDK\game\m_boss2.c(470,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss2.c(470,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss2.c(507,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss2.c(507,75): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss2.c(507,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss2.c(507,41): warning C4100: 'inflictor': unreferenced formal parameter
+  m_boss3.c
+C:\_repos\quake2-full_SDK\game\m_boss3.c(31,56): warning C4100: 'activator': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss3.c(31,40): warning C4100: 'other': unreferenced formal parameter
+  m_boss31.c
+C:\_repos\quake2-full_SDK\game\m_boss31.c(31,8): warning C4431: missing type specifier - int assumed. Note: C no longer supports default-int
+C:\_repos\quake2-full_SDK\game\m_boss31.c(416,54): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(416,41): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(560,26): warning C4100: 'self': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(589,89): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(589,74): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(589,60): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss31.c(589,40): warning C4100: 'inflictor': unreferenced formal parameter
+  m_boss32.c
+C:\_repos\quake2-full_SDK\game\m_boss32.c(555,56): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss32.c(555,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss32.c(601,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss32.c(673,91): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss32.c(673,62): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_boss32.c(673,42): warning C4100: 'inflictor': unreferenced formal parameter
+  m_brain.c
+C:\_repos\quake2-full_SDK\game\m_brain.c(48,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(542,65): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(542,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(542,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(586,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(586,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_brain.c(586,41): warning C4100: 'inflictor': unreferenced formal parameter
+  m_chick.c
+C:\_repos\quake2-full_SDK\game\m_chick.c(266,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(266,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(353,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(353,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(353,41): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(430,59): warning C4100: 'eta': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_chick.c(619,42): warning C4100: 'other': unreferenced formal parameter
+  m_flipper.c
+C:\_repos\quake2-full_SDK\game\m_flipper.c(223,67): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(223,57): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(223,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(327,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(332,92): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(332,63): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flipper.c(332,43): warning C4100: 'inflictor': unreferenced formal parameter
+  m_float.c
+C:\_repos\quake2-full_SDK\game\m_float.c(41,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_float.c(548,114): error C2065: 'MOD_UNKNOWN': undeclared identifier
+  m_flyer.c
+C:\_repos\quake2-full_SDK\game\m_flyer.c(52,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(531,65): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(531,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(531,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(564,89): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(564,74): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(564,60): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_flyer.c(564,40): warning C4100: 'inflictor': unreferenced formal parameter
+  m_gladiator.c
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(49,47): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(240,69): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(240,59): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(240,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(308,94): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(308,65): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gladiator.c(308,45): warning C4100: 'inflictor': unreferenced formal parameter
+  m_gunner.c
+C:\_repos\quake2-full_SDK\game\m_gunner.c(46,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(283,56): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(283,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(335,91): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(335,62): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(335,42): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_gunner.c(409,60): warning C4100: 'eta': unreferenced formal parameter
+  m_hover.c
+C:\_repos\quake2-full_SDK\game\m_hover.c(43,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_hover.c(487,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_hover.c(487,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_hover.c(541,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_hover.c(541,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_hover.c(541,41): warning C4100: 'inflictor': unreferenced formal parameter
+  m_infantry.c
+C:\_repos\quake2-full_SDK\game\m_infantry.c(215,68): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(215,58): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(215,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(299,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(386,93): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(386,64): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(386,44): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_infantry.c(466,62): warning C4100: 'eta': unreferenced formal parameter
+  m_insane.c
+C:\_repos\quake2-full_SDK\game\m_insane.c(477,66): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_insane.c(477,56): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_insane.c(477,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_insane.c(581,91): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_insane.c(581,62): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_insane.c(581,42): warning C4100: 'inflictor': unreferenced formal parameter
+  m_medic.c
+C:\_repos\quake2-full_SDK\game\m_medic.c(116,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(317,65): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(317,55): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(317,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(413,90): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(413,61): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(413,41): warning C4100: 'inflictor': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_medic.c(494,59): warning C4100: 'eta': unreferenced formal parameter
+  m_move.c
+  m_mutant.c
+C:\_repos\quake2-full_SDK\game\m_mutant.c(62,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_mutant.c(328,83): error C2065: 'MOD_UNKNOWN': undeclared identifier
+  m_parasite.c
+C:\_repos\quake2-full_SDK\game\m_parasite.c(65,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_parasite.c(275,68): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_parasite.c(275,58): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_parasite.c(275,45): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_parasite.c(363,110): error C2065: 'MOD_UNKNOWN': undeclared identifier
+  m_soldier.c
+C:\_repos\quake2-full_SDK\game\m_soldier.c(409,67): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_soldier.c(409,57): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_soldier.c(409,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_soldier.c(792,44): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_soldier.c(1144,63): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_soldier.c(1144,43): warning C4100: 'inflictor': unreferenced formal parameter
+  m_supertank.c
+C:\_repos\quake2-full_SDK\game\m_supertank.c(452,59): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_supertank.c(452,46): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_supertank.c(657,94): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_supertank.c(657,79): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_supertank.c(657,65): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_supertank.c(657,45): warning C4100: 'inflictor': unreferenced formal parameter
+  Generating Code...
+  Compiling...
+  m_tank.c
+C:\_repos\quake2-full_SDK\game\m_tank.c(49,42): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_tank.c(288,54): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_tank.c(288,41): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_tank.c(753,89): warning C4100: 'point': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_tank.c(753,60): warning C4100: 'attacker': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\m_tank.c(753,40): warning C4100: 'inflictor': unreferenced formal parameter
+  p_client.c
+C:\_repos\quake2-full_SDK\game\p_client.c(70,42): warning C4100: 'self': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_client.c(179,66): warning C4100: 'damage': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_client.c(179,56): warning C4100: 'kick': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_client.c(179,43): warning C4100: 'other': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_client.c(179,28): warning C4100: 'self': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_client.c(219,19): error C2065: 'MOD_FRIENDLY_FIRE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(223,23): error C2065: 'MOD_FRIENDLY_FIRE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(224,25): error C2065: 'MOD_FRIENDLY_FIRE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(233,8): error C2065: 'MOD_FALLING': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(236,8): error C2065: 'MOD_CRUSH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(239,8): error C2065: 'MOD_WATER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(242,8): error C2065: 'MOD_SLIME': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(245,8): error C2065: 'MOD_LAVA': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(248,8): error C2065: 'MOD_EXPLOSIVE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(249,8): error C2065: 'MOD_BARREL': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(252,8): error C2065: 'MOD_EXIT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(255,8): error C2065: 'MOD_TARGET_LASER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(258,8): error C2065: 'MOD_TARGET_BLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(261,8): error C2065: 'MOD_BOMB': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(262,8): error C2065: 'MOD_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(263,8): error C2065: 'MOD_TRIGGER_HURT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(274,9): error C2065: 'MOD_HELD_GRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(280,9): error C2065: 'MOD_HG_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(281,9): error C2065: 'MOD_G_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(289,9): error C2065: 'MOD_R_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(297,9): error C2065: 'MOD_BFG_BLAST': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(324,9): error C2065: 'MOD_BLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(327,9): error C2065: 'MOD_SHOTGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(330,9): error C2065: 'MOD_SSHOTGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(334,9): error C2065: 'MOD_MACHINEGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(337,9): error C2065: 'MOD_CHAINGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(341,9): error C2065: 'MOD_GRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(345,9): error C2065: 'MOD_G_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(349,9): error C2065: 'MOD_ROCKET': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(353,9): error C2065: 'MOD_R_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(357,9): error C2065: 'MOD_HYPERBLASTER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(361,9): error C2065: 'MOD_RAILGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(364,9): error C2065: 'MOD_BFG_LASER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(368,9): error C2065: 'MOD_BFG_BLAST': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(372,9): error C2065: 'MOD_BFG_EFFECT': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(376,9): error C2065: 'MOD_HANDGRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(380,9): error C2065: 'MOD_HG_SPLASH': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(384,9): error C2065: 'MOD_HELD_GRENADE': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(388,9): error C2065: 'MOD_TELEFRAG': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_client.c(233,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(236,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(239,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(242,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(245,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(248,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(249,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(252,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(255,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(258,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(261,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(262,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(263,8): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(274,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(280,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(281,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(289,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(297,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(324,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(327,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(330,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(334,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(337,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(341,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(345,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(349,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(353,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(357,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(361,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(364,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(368,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(372,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(376,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(380,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(384,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(388,9): error C2051: case expression not constant
+C:\_repos\quake2-full_SDK\game\p_client.c(461,1): error C2059: syntax error: '}'
+C:\_repos\quake2-full_SDK\game\p_client.c(532,3): warning C4013: 'LookAtKiller' undefined; assuming extern returning int
+C:\_repos\quake2-full_SDK\game\p_client.c(535,3): warning C4013: 'TossClientWeapon' undefined; assuming extern returning int
+C:\_repos\quake2-full_SDK\game\p_client.c(628,15): error C2039: 'max_bullets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(629,15): error C2039: 'max_shells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(630,15): error C2039: 'max_rockets': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(631,15): error C2039: 'max_grenades': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(632,15): error C2039: 'max_cells': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(633,15): error C2039: 'max_slugs': is not a member of 'client_persistant_t'
+      C:\_repos\quake2-full_SDK\game\g_local.h(834,1):
+      see declaration of 'client_persistant_t'
+  
+C:\_repos\quake2-full_SDK\game\p_client.c(1376,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\p_client.c(1381,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\p_client.c(1421,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  p_hud.c
+C:\_repos\quake2-full_SDK\game\p_hud.c(234,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\_repos\quake2-full_SDK\game\p_hud.c(245,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  p_trail.c
+  p_view.c
+C:\_repos\quake2-full_SDK\game\p_view.c(42,27): warning C4100: 'angles': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_view.c(563,80): error C2065: 'MOD_FALLING': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_view.c(695,138): error C2065: 'MOD_WATER': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_view.c(724,117): error C2065: 'MOD_LAVA': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_view.c(726,117): error C2065: 'MOD_LAVA': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_view.c(733,117): error C2065: 'MOD_SLIME': undeclared identifier
+  p_weapon.c
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1016,2): warning C4013: 'fire_blasterBullet' undefined; assuming extern returning int
+C:\_repos\quake2-full_SDK\game\p_weapon.c(953,44): warning C4100: 'g_offset': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1046,64): warning C4113: 'void (__cdecl *)(edict_t *,vec_t *,int,qboolean,int)' differs in parameter lists from 'void (__cdecl *)(edict_t *)'
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1050,42): warning C4100: 'g_offset': unreferenced formal parameter
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1176,65): warning C4113: 'void (__cdecl *)(edict_t *,vec_t *,int,qboolean,int)' differs in parameter lists from 'void (__cdecl *)(edict_t *)'
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1217,96): error C2065: 'MOD_SHOTGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1219,85): error C2065: 'MOD_SHOTGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1270,127): error C2065: 'MOD_SSHOTGUN': undeclared identifier
+C:\_repos\quake2-full_SDK\game\p_weapon.c(1273,127): error C2065: 'MOD_SSHOTGUN': undeclared identifier
+  Generating Code...
+C:\_repos\quake2-full_SDK\game\p_hud.c(423,1): warning C4701: potentially uninitialized local variable 'cells' used

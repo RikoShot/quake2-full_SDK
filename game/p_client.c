@@ -263,6 +263,9 @@ void ClientObituary (edict_t *self, edict_t *inflictor, edict_t *attacker)
 		case MOD_TRIGGER_HURT:
 			message = "was in the wrong place";
 			break;
+		case MOD_BATTERY:
+			message = "Battery Depleted";
+			break;
 		}
 		if (attacker == self)
 		{
@@ -270,6 +273,9 @@ void ClientObituary (edict_t *self, edict_t *inflictor, edict_t *attacker)
 			{
 			case MOD_HELD_GRENADE:
 				message = "tried to put the pin back in";
+				break;
+			case MOD_BATTERY:
+				message = "Battery Depleted";
 				break;
 			case MOD_HG_SPLASH:
 			case MOD_G_SPLASH:
@@ -407,7 +413,7 @@ void ClientObituary (edict_t *self, edict_t *inflictor, edict_t *attacker)
 
 void Touch_Item (edict_t *ent, edict_t *other, cplane_t *plane, csurface_t *surf);
 
-void TossClientWeapon (edict_t *self)
+/*void TossClientWeapon(edict_t* self)
 {
 	gitem_t		*item;
 	edict_t		*drop;
@@ -451,7 +457,7 @@ void TossClientWeapon (edict_t *self)
 		drop->touch = Touch_Item;
 		drop->nextthink = level.time + (self->client->quad_framenum - level.framenum) * FRAMETIME;
 		drop->think = G_FreeEdict;
-	}
+	}*/
 }
 
 

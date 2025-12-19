@@ -464,7 +464,7 @@ extern	int	body_armor_index;
 
 
 // means of death
-#define MOD_UNKNOWN			0
+/*#define MOD_UNKNOWN			0
 #define MOD_BLASTER			1
 #define MOD_SHOTGUN			2
 #define MOD_SSHOTGUN		3
@@ -497,8 +497,11 @@ extern	int	body_armor_index;
 #define MOD_TARGET_LASER	30
 #define MOD_TRIGGER_HURT	31
 #define MOD_HIT				32
-#define MOD_TARGET_BLASTER	33
-#define MOD_FRIENDLY_FIRE	0x8000000
+#define MOD_TARGET_BLASTER	33*/
+#define MOD_BATTERY			0
+#define MOD_KNOCKOUT		1
+#define MOD_SUICIDE			2
+//#define MOD_FRIENDLY_FIRE	0x8000000
 
 extern	int	meansOfDeath;
 
@@ -836,6 +839,10 @@ typedef struct
 	qboolean	connected;			// a loadgame will leave valid entities that
 									// just don't have a connection yet
 
+	//Battery Mechanic
+	int			battery;
+	int			max_battery;
+
 	// values saved and restored from edicts when changing levels
 	int			health;
 	int			max_health;
@@ -845,12 +852,12 @@ typedef struct
 	int			inventory[MAX_ITEMS];
 
 	// ammo capacities
-	int			max_bullets;
-	int			max_shells;
-	int			max_rockets;
-	int			max_grenades;
-	int			max_cells;
-	int			max_slugs;
+	//int			max_bullets;
+	//int			max_shells;
+	//int			max_rockets;
+	//int			max_grenades;
+	//int			max_cells;
+	//int			max_slugs;
 
 	gitem_t		*weapon;
 	gitem_t		*lastweapon;
@@ -943,6 +950,11 @@ struct gclient_s
 	float		invincible_framenum;
 	float		breather_framenum;
 	float		enviro_framenum;
+	float		firepower_framenum;
+	float		accelerate_framenum;
+	float		shutdown_framenum;
+	float		killswitch_framenum;
+
 
 	qboolean	grenade_blew_up;
 	float		grenade_time;
