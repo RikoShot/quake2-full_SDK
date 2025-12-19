@@ -1,7 +1,9 @@
 
 Assault Android Quake is a Quake MOd reimagining of one of my childhood game growing up, Assault Android Cactus - by Witchbeam.
 
+
 At the start ofthe game, you'll be promted to selcets an Android
+Each android comes with 2 weapons.
 - Cactus
 - Holly
 - Lemon
@@ -11,8 +13,6 @@ At the start ofthe game, you'll be promted to selcets an Android
 Use the command consle to select an android:
 
 class (name of android in lowercase)
-
-Each android comes with 2 weapons.
 
 
 Oh and make sure to keep an eye on your BATTERY!
